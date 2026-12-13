@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T22:56:41.571624+00:00",
+  "generated_at": "2026-12-13T22:39:25.062982+00:00",
   "tickers": [
     "AAPL",
     "MSFT",
@@ -3263,19 +3263,19 @@
       "ticker": "GC=F",
       "latest_price": 3743.7,
       "forecast": [
-        3886.95,
-        3820.96,
-        3554.21,
-        3439.36,
-        3316.43,
-        3163.81,
-        2982.59
+        3822.5,
+        3757.83,
+        3553.4,
+        3442.32,
+        3323.81,
+        3176.43,
+        3003.08
       ],
-      "next_day_price": 3886.95,
-      "next_day_pct": 3.83,
-      "pct_change_7d": -20.33,
+      "next_day_price": 3822.5,
+      "next_day_pct": 2.1,
+      "pct_change_7d": -19.78,
       "momentum_5d": -1.09,
-      "annualized_vol": 24.38,
+      "annualized_vol": 24.16,
       "signal": "bearish",
       "history": [
         {
@@ -3531,21 +3531,21 @@
     },
     {
       "ticker": "SI=F",
-      "latest_price": 43.29,
+      "latest_price": 43.68,
       "forecast": [
-        47.3,
-        45.2,
-        37.1,
-        33.74,
-        29.95,
-        25.51,
-        20.41
+        44.37,
+        43.55,
+        42.15,
+        40.69,
+        39.09,
+        37.16,
+        34.89
       ],
-      "next_day_price": 47.3,
-      "next_day_pct": 9.25,
-      "pct_change_7d": -52.87,
-      "momentum_5d": -3.01,
-      "annualized_vol": 43.31,
+      "next_day_price": 44.37,
+      "next_day_pct": 1.57,
+      "pct_change_7d": -20.12,
+      "momentum_5d": -2.13,
+      "annualized_vol": 43.16,
       "signal": "bearish",
       "history": [
         {
@@ -3786,7 +3786,7 @@
         },
         {
           "ds": "2026-12-11",
-          "y": 43.29199981689453
+          "y": 43.68199920654297
         }
       ],
       "forecast_dates": [
@@ -3801,21 +3801,21 @@
     },
     {
       "ticker": "HG=F",
-      "latest_price": 5.39,
+      "latest_price": 5.46,
       "forecast": [
         5.44,
-        5.33,
-        5.1,
-        4.95,
-        4.75,
-        4.52,
-        4.29
+        5.34,
+        5.17,
+        5.04,
+        4.85,
+        4.64,
+        4.43
       ],
       "next_day_price": 5.44,
-      "next_day_pct": 0.94,
-      "pct_change_7d": -20.46,
-      "momentum_5d": -1.46,
-      "annualized_vol": 24.83,
+      "next_day_pct": -0.42,
+      "pct_change_7d": -18.87,
+      "momentum_5d": -0.09,
+      "annualized_vol": 24.81,
       "signal": "bearish",
       "history": [
         {
@@ -4056,7 +4056,7 @@
         },
         {
           "ds": "2026-12-11",
-          "y": 5.388999938964844
+          "y": 5.464000225067139
         }
       ],
       "forecast_dates": [
