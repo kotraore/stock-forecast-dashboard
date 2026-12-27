@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T13:59:03.731569+00:00",
+  "generated_at": "2026-12-27T14:15:54.825578+00:00",
   "tickers": [
     "AAPL",
     "MSFT",
@@ -293,17 +293,17 @@
       "ticker": "MSFT",
       "latest_price": 466.63,
       "forecast": [
-        498.0,
-        454.24,
-        479.38,
-        574.44,
-        605.38,
-        639.97,
-        680.33
+        497.98,
+        458.23,
+        482.64,
+        572.05,
+        601.84,
+        635.05,
+        673.92
       ],
-      "next_day_price": 498.0,
+      "next_day_price": 497.98,
       "next_day_pct": 6.72,
-      "pct_change_7d": 45.8,
+      "pct_change_7d": 44.42,
       "momentum_5d": 3.2,
       "annualized_vol": 37.24,
       "signal": "bullish",
@@ -563,17 +563,17 @@
       "ticker": "GOOGL",
       "latest_price": 292.91,
       "forecast": [
-        305.06,
-        294.72,
-        306.83,
-        346.37,
-        361.09,
-        377.22,
-        392.6
+        299.46,
+        294.87,
+        303.02,
+        328.75,
+        338.14,
+        348.17,
+        356.87
       ],
-      "next_day_price": 305.06,
-      "next_day_pct": 4.15,
-      "pct_change_7d": 34.03,
+      "next_day_price": 299.46,
+      "next_day_pct": 2.24,
+      "pct_change_7d": 21.84,
       "momentum_5d": 3.69,
       "annualized_vol": 38.77,
       "signal": "bullish",
@@ -3261,21 +3261,21 @@
     },
     {
       "ticker": "GC=F",
-      "latest_price": 3646.7,
+      "latest_price": 3651.5,
       "forecast": [
-        3626.14,
-        3439.98,
-        3477.11,
-        3739.19,
-        3800.92,
-        3890.6,
-        3996.54
+        3645.55,
+        3452.07,
+        3503.24,
+        3801.48,
+        3883.34,
+        3996.27,
+        4130.62
       ],
-      "next_day_price": 3626.14,
-      "next_day_pct": -0.56,
-      "pct_change_7d": 9.59,
-      "momentum_5d": -0.85,
-      "annualized_vol": 23.91,
+      "next_day_price": 3645.55,
+      "next_day_pct": -0.16,
+      "pct_change_7d": 13.12,
+      "momentum_5d": -0.72,
+      "annualized_vol": 23.97,
       "signal": "watch",
       "history": [
         {
@@ -3516,7 +3516,7 @@
         },
         {
           "ds": "2026-12-24",
-          "y": 3646.699951171875
+          "y": 3651.5
         }
       ],
       "forecast_dates": [
@@ -3531,22 +3531,22 @@
     },
     {
       "ticker": "SI=F",
-      "latest_price": 42.42,
+      "latest_price": 42.81,
       "forecast": [
-        41.77,
-        38.6,
-        39.3,
-        44.02,
-        45.14,
-        46.57,
-        48.4
+        41.51,
+        39.78,
+        40.12,
+        42.66,
+        43.21,
+        43.95,
+        45.03
       ],
-      "next_day_price": 41.77,
-      "next_day_pct": -1.53,
-      "pct_change_7d": 14.08,
-      "momentum_5d": -0.75,
-      "annualized_vol": 42.16,
-      "signal": "watch",
+      "next_day_price": 41.51,
+      "next_day_pct": -3.03,
+      "pct_change_7d": 5.18,
+      "momentum_5d": 0.15,
+      "annualized_vol": 42.51,
+      "signal": "bullish",
       "history": [
         {
           "ds": "2026-10-01",
@@ -3786,7 +3786,7 @@
         },
         {
           "ds": "2026-12-24",
-          "y": 42.42399978637695
+          "y": 42.810001373291016
         }
       ],
       "forecast_dates": [
@@ -3801,21 +3801,21 @@
     },
     {
       "ticker": "HG=F",
-      "latest_price": 5.45,
+      "latest_price": 5.51,
       "forecast": [
-        5.62,
-        5.32,
-        5.49,
-        6.16,
-        6.41,
-        6.65,
-        6.93
+        5.64,
+        5.33,
+        5.51,
+        6.22,
+        6.48,
+        6.75,
+        7.05
       ],
-      "next_day_price": 5.62,
-      "next_day_pct": 2.99,
-      "pct_change_7d": 27.02,
-      "momentum_5d": 1.34,
-      "annualized_vol": 24.51,
+      "next_day_price": 5.64,
+      "next_day_pct": 2.38,
+      "pct_change_7d": 27.89,
+      "momentum_5d": 2.41,
+      "annualized_vol": 24.75,
       "signal": "bullish",
       "history": [
         {
@@ -4056,7 +4056,7 @@
         },
         {
           "ds": "2026-12-24",
-          "y": 5.454999923706055
+          "y": 5.512499809265137
         }
       ],
       "forecast_dates": [
