@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T15:06:10.431886+00:00",
+  "generated_at": "2027-01-01T15:38:43.183650+00:00",
   "tickers": [
     "AAPL",
     "MSFT",
@@ -21,22 +21,22 @@
   "snapshots": [
     {
       "ticker": "AAPL",
-      "latest_price": 339.03,
+      "latest_price": 337.33,
       "forecast": [
-        335.9,
-        335.28,
+        339.81,
+        332.48,
+        330.54,
+        333.55,
         330.17,
-        319.95,
-        312.08,
-        305.78,
-        297.49
+        328.45,
+        325.68
       ],
-      "next_day_price": 335.9,
-      "next_day_pct": -0.92,
-      "pct_change_7d": -12.25,
-      "momentum_5d": -1.92,
-      "annualized_vol": 24.94,
-      "signal": "bearish",
+      "next_day_price": 339.81,
+      "next_day_pct": 0.74,
+      "pct_change_7d": -3.45,
+      "momentum_5d": -2.41,
+      "annualized_vol": 24.97,
+      "signal": "watch",
       "history": [
         {
           "ds": "2026-10-07",
@@ -276,7 +276,7 @@
         },
         {
           "ds": "2026-12-31",
-          "y": 339.0299987792969
+          "y": 337.3299865722656
         }
       ],
       "forecast_dates": [
@@ -291,21 +291,21 @@
     },
     {
       "ticker": "MSFT",
-      "latest_price": 459.78,
+      "latest_price": 457.31,
       "forecast": [
-        469.23,
-        459.81,
-        460.29,
-        472.05,
-        469.9,
-        466.95,
-        465.94
+        465.52,
+        460.98,
+        458.81,
+        460.36,
+        454.33,
+        447.24,
+        441.05
       ],
-      "next_day_price": 469.23,
-      "next_day_pct": 2.05,
-      "pct_change_7d": 1.34,
-      "momentum_5d": -1.47,
-      "annualized_vol": 36.24,
+      "next_day_price": 465.52,
+      "next_day_pct": 1.79,
+      "pct_change_7d": -3.56,
+      "momentum_5d": -2.0,
+      "annualized_vol": 36.19,
       "signal": "watch",
       "history": [
         {
@@ -546,7 +546,7 @@
         },
         {
           "ds": "2026-12-31",
-          "y": 459.7799072265625
+          "y": 457.30999755859375
         }
       ],
       "forecast_dates": [
@@ -561,21 +561,21 @@
     },
     {
       "ticker": "GOOGL",
-      "latest_price": 281.2,
+      "latest_price": 281.25,
       "forecast": [
-        284.54,
-        287.19,
-        287.33,
-        289.81,
-        289.12,
-        288.26,
-        285.3
+        284.29,
+        287.69,
+        287.73,
+        289.29,
+        288.5,
+        287.54,
+        284.47
       ],
-      "next_day_price": 284.54,
-      "next_day_pct": 1.19,
-      "pct_change_7d": 1.46,
-      "momentum_5d": -4.0,
-      "annualized_vol": 37.97,
+      "next_day_price": 284.29,
+      "next_day_pct": 1.08,
+      "pct_change_7d": 1.15,
+      "momentum_5d": -3.98,
+      "annualized_vol": 38.08,
       "signal": "watch",
       "history": [
         {
@@ -816,7 +816,7 @@
         },
         {
           "ds": "2026-12-31",
-          "y": 281.20001220703125
+          "y": 281.25
         }
       ],
       "forecast_dates": [
@@ -831,21 +831,21 @@
     },
     {
       "ticker": "AMZN",
-      "latest_price": 269.82,
+      "latest_price": 270.02,
       "forecast": [
-        276.29,
-        278.85,
-        280.66,
-        283.13,
-        285.06,
-        286.99,
-        287.65
+        277.62,
+        281.66,
+        284.04,
+        286.22,
+        288.67,
+        291.5,
+        292.83
       ],
-      "next_day_price": 276.29,
-      "next_day_pct": 2.4,
-      "pct_change_7d": 6.61,
-      "momentum_5d": -1.6,
-      "annualized_vol": 37.97,
+      "next_day_price": 277.62,
+      "next_day_pct": 2.81,
+      "pct_change_7d": 8.45,
+      "momentum_5d": -1.53,
+      "annualized_vol": 38.08,
       "signal": "watch",
       "history": [
         {
@@ -1086,7 +1086,7 @@
         },
         {
           "ds": "2026-12-31",
-          "y": 269.82000732421875
+          "y": 270.0199890136719
         }
       ],
       "forecast_dates": [
@@ -1101,21 +1101,21 @@
     },
     {
       "ticker": "META",
-      "latest_price": 700.75,
+      "latest_price": 703.13,
       "forecast": [
-        695.8,
-        689.87,
-        682.7,
-        678.18,
-        672.21,
-        665.54,
-        654.74
+        694.87,
+        698.84,
+        690.89,
+        674.84,
+        667.92,
+        660.07,
+        648.29
       ],
-      "next_day_price": 695.8,
-      "next_day_pct": -0.71,
-      "pct_change_7d": -6.57,
-      "momentum_5d": -4.9,
-      "annualized_vol": 46.8,
+      "next_day_price": 694.87,
+      "next_day_pct": -1.17,
+      "pct_change_7d": -7.8,
+      "momentum_5d": -4.58,
+      "annualized_vol": 45.37,
       "signal": "bearish",
       "history": [
         {
@@ -1356,7 +1356,7 @@
         },
         {
           "ds": "2026-12-31",
-          "y": 700.75
+          "y": 703.1300048828125
         }
       ],
       "forecast_dates": [
@@ -1371,21 +1371,21 @@
     },
     {
       "ticker": "TSLA",
-      "latest_price": 388.27,
+      "latest_price": 389.99,
       "forecast": [
-        384.65,
-        395.94,
-        391.27,
-        373.39,
-        367.83,
-        359.24,
-        348.47
+        380.61,
+        397.36,
+        389.41,
+        359.39,
+        349.04,
+        335.67,
+        318.99
       ],
-      "next_day_price": 384.65,
-      "next_day_pct": -0.93,
-      "pct_change_7d": -10.25,
-      "momentum_5d": -1.33,
-      "annualized_vol": 53.7,
+      "next_day_price": 380.61,
+      "next_day_pct": -2.41,
+      "pct_change_7d": -18.21,
+      "momentum_5d": -0.9,
+      "annualized_vol": 53.89,
       "signal": "bearish",
       "history": [
         {
@@ -1626,7 +1626,7 @@
         },
         {
           "ds": "2026-12-31",
-          "y": 388.2699890136719
+          "y": 389.989990234375
         }
       ],
       "forecast_dates": [
@@ -1641,21 +1641,21 @@
     },
     {
       "ticker": "SNOW",
-      "latest_price": 314.2,
+      "latest_price": 312.8,
       "forecast": [
-        317.37,
-        316.78,
-        322.04,
-        334.86,
-        340.83,
-        345.43,
-        352.55
+        315.97,
+        316.2,
+        321.11,
+        332.45,
+        338.02,
+        342.32,
+        349.02
       ],
-      "next_day_price": 317.37,
+      "next_day_price": 315.97,
       "next_day_pct": 1.01,
-      "pct_change_7d": 12.2,
-      "momentum_5d": 5.28,
-      "annualized_vol": 51.72,
+      "pct_change_7d": 11.58,
+      "momentum_5d": 4.81,
+      "annualized_vol": 51.78,
       "signal": "bullish",
       "history": [
         {
@@ -1896,7 +1896,7 @@
         },
         {
           "ds": "2026-12-31",
-          "y": 314.1993103027344
+          "y": 312.79998779296875
         }
       ],
       "forecast_dates": [
@@ -1911,21 +1911,21 @@
     },
     {
       "ticker": "COIN",
-      "latest_price": 97.49,
+      "latest_price": 94.46,
       "forecast": [
-        93.94,
+        93.26,
         84.67,
         83.3,
-        92.38,
-        89.34,
-        86.77,
-        85.12
+        91.65,
+        89.28,
+        85.86,
+        84.2
       ],
-      "next_day_price": 93.94,
-      "next_day_pct": -3.64,
-      "pct_change_7d": -12.69,
-      "momentum_5d": -4.16,
-      "annualized_vol": 74.18,
+      "next_day_price": 93.26,
+      "next_day_pct": -1.27,
+      "pct_change_7d": -10.86,
+      "momentum_5d": -7.14,
+      "annualized_vol": 73.05,
       "signal": "bearish",
       "history": [
         {
@@ -2166,7 +2166,7 @@
         },
         {
           "ds": "2026-12-31",
-          "y": 97.48999786376953
+          "y": 94.45999908447266
         }
       ],
       "forecast_dates": [
@@ -2181,22 +2181,22 @@
     },
     {
       "ticker": "NET",
-      "latest_price": 418.92,
+      "latest_price": 410.41,
       "forecast": [
-        415.65,
-        426.92,
-        429.42,
-        425.33,
-        427.82,
-        427.88,
-        431.59
+        416.74,
+        429.34,
+        433.23,
+        430.85,
+        434.74,
+        436.81,
+        441.77
       ],
-      "next_day_price": 415.65,
-      "next_day_pct": -0.78,
-      "pct_change_7d": 3.03,
-      "momentum_5d": 5.54,
-      "annualized_vol": 69.73,
-      "signal": "watch",
+      "next_day_price": 416.74,
+      "next_day_pct": 1.54,
+      "pct_change_7d": 7.64,
+      "momentum_5d": 3.4,
+      "annualized_vol": 70.07,
+      "signal": "bullish",
       "history": [
         {
           "ds": "2026-10-07",
@@ -2436,7 +2436,7 @@
         },
         {
           "ds": "2026-12-31",
-          "y": 418.9150085449219
+          "y": 410.4100036621094
         }
       ],
       "forecast_dates": [
@@ -2451,22 +2451,22 @@
     },
     {
       "ticker": "MDB",
-      "latest_price": 285.15,
+      "latest_price": 281.72,
       "forecast": [
-        272.93,
-        256.66,
-        249.71,
-        254.89,
-        247.25,
-        235.9,
-        226.39
+        273.07,
+        260.03,
+        252.83,
+        254.14,
+        246.68,
+        233.87,
+        223.71
       ],
-      "next_day_price": 272.93,
-      "next_day_pct": -4.28,
-      "pct_change_7d": -20.61,
-      "momentum_5d": 1.08,
-      "annualized_vol": 71.27,
-      "signal": "watch",
+      "next_day_price": 273.07,
+      "next_day_pct": -3.07,
+      "pct_change_7d": -20.59,
+      "momentum_5d": -0.14,
+      "annualized_vol": 70.87,
+      "signal": "bearish",
       "history": [
         {
           "ds": "2026-10-07",
@@ -2706,7 +2706,7 @@
         },
         {
           "ds": "2026-12-31",
-          "y": 285.1499938964844
+          "y": 281.7200012207031
         }
       ],
       "forecast_dates": [
@@ -2721,21 +2721,21 @@
     },
     {
       "ticker": "BTG",
-      "latest_price": 4.85,
+      "latest_price": 4.73,
       "forecast": [
+        4.83,
+        4.62,
+        4.66,
         4.91,
-        4.74,
-        4.8,
-        5.07,
-        5.12,
-        5.21,
-        5.3
+        4.94,
+        4.99,
+        5.05
       ],
-      "next_day_price": 4.91,
-      "next_day_pct": 1.36,
-      "pct_change_7d": 9.38,
-      "momentum_5d": -1.12,
-      "annualized_vol": 59.77,
+      "next_day_price": 4.83,
+      "next_day_pct": 2.14,
+      "pct_change_7d": 6.74,
+      "momentum_5d": -3.47,
+      "annualized_vol": 59.78,
       "signal": "watch",
       "history": [
         {
@@ -2976,7 +2976,7 @@
         },
         {
           "ds": "2026-12-31",
-          "y": 4.845099925994873
+          "y": 4.730000019073486
         }
       ],
       "forecast_dates": [
@@ -2991,21 +2991,21 @@
     },
     {
       "ticker": "BTO.TO",
-      "latest_price": 6.98,
+      "latest_price": 6.85,
       "forecast": [
-        7.12,
-        6.94,
-        7.06,
-        7.45,
-        7.55,
-        7.73,
-        7.9
+        7.08,
+        6.89,
+        7.01,
+        7.42,
+        7.53,
+        7.71,
+        7.88
       ],
-      "next_day_price": 7.12,
-      "next_day_pct": 2.0,
-      "pct_change_7d": 13.23,
-      "momentum_5d": -0.43,
-      "annualized_vol": 59.96,
+      "next_day_price": 7.08,
+      "next_day_pct": 3.4,
+      "pct_change_7d": 15.1,
+      "momentum_5d": -2.28,
+      "annualized_vol": 59.83,
       "signal": "watch",
       "history": [
         {
@@ -3246,7 +3246,7 @@
         },
         {
           "ds": "2026-12-31",
-          "y": 6.980000019073486
+          "y": 6.849999904632568
         }
       ],
       "forecast_dates": [
@@ -3261,21 +3261,21 @@
     },
     {
       "ticker": "GC=F",
-      "latest_price": 3583.6,
+      "latest_price": 3596.7,
       "forecast": [
-        3634.24,
-        3542.13,
-        3596.41,
-        3800.78,
-        3865.98,
-        3951.71,
-        4049.24
+        3604.91,
+        3542.18,
+        3575.28,
+        3706.77,
+        3745.25,
+        3798.44,
+        3862.24
       ],
-      "next_day_price": 3634.24,
-      "next_day_pct": 1.41,
-      "pct_change_7d": 12.99,
-      "momentum_5d": -1.73,
-      "annualized_vol": 23.89,
+      "next_day_price": 3604.91,
+      "next_day_pct": 0.23,
+      "pct_change_7d": 7.38,
+      "momentum_5d": -1.37,
+      "annualized_vol": 23.98,
       "signal": "watch",
       "history": [
         {
@@ -3516,7 +3516,7 @@
         },
         {
           "ds": "2026-12-31",
-          "y": 3583.60009765625
+          "y": 3596.699951171875
         }
       ],
       "forecast_dates": [
@@ -3531,21 +3531,21 @@
     },
     {
       "ticker": "SI=F",
-      "latest_price": 42.81,
+      "latest_price": 42.44,
       "forecast": [
-        42.51,
-        41.57,
-        42.35,
-        45.04,
-        45.89,
-        46.89,
-        48.24
+        42.29,
+        41.32,
+        42.06,
+        44.67,
+        45.48,
+        46.41,
+        47.69
       ],
-      "next_day_price": 42.51,
-      "next_day_pct": -0.72,
-      "pct_change_7d": 12.67,
-      "momentum_5d": 0.92,
-      "annualized_vol": 42.9,
+      "next_day_price": 42.29,
+      "next_day_pct": -0.37,
+      "pct_change_7d": 12.37,
+      "momentum_5d": 0.04,
+      "annualized_vol": 42.77,
       "signal": "bullish",
       "history": [
         {
@@ -3786,7 +3786,7 @@
         },
         {
           "ds": "2026-12-31",
-          "y": 42.814998626708984
+          "y": 42.44200134277344
         }
       ],
       "forecast_dates": [
@@ -3801,21 +3801,21 @@
     },
     {
       "ticker": "HG=F",
-      "latest_price": 6.0,
+      "latest_price": 5.98,
       "forecast": [
-        5.78,
-        5.84,
-        5.95,
-        6.13,
-        6.26,
-        6.37,
-        6.5
+        5.8,
+        5.86,
+        5.98,
+        6.19,
+        6.33,
+        6.46,
+        6.61
       ],
-      "next_day_price": 5.78,
-      "next_day_pct": -3.71,
-      "pct_change_7d": 8.31,
-      "momentum_5d": 10.07,
-      "annualized_vol": 28.52,
+      "next_day_price": 5.8,
+      "next_day_pct": -3.02,
+      "pct_change_7d": 10.46,
+      "momentum_5d": 9.65,
+      "annualized_vol": 28.29,
       "signal": "bullish",
       "history": [
         {
@@ -4056,7 +4056,7 @@
         },
         {
           "ds": "2026-12-31",
-          "y": 6.004499912261963
+          "y": 5.981500148773193
         }
       ],
       "forecast_dates": [
@@ -4071,22 +4071,22 @@
     },
     {
       "ticker": "LIT",
-      "latest_price": 55.85,
+      "latest_price": 55.54,
       "forecast": [
-        56.32,
-        57.56,
-        58.2,
-        58.57,
-        59.3,
-        59.99,
-        60.57
+        55.19,
+        56.1,
+        55.93,
+        55.01,
+        54.58,
+        54.0,
+        53.07
       ],
-      "next_day_price": 56.32,
-      "next_day_pct": 0.86,
-      "pct_change_7d": 8.46,
-      "momentum_5d": 0.77,
-      "annualized_vol": 27.9,
-      "signal": "bullish",
+      "next_day_price": 55.19,
+      "next_day_pct": -0.64,
+      "pct_change_7d": -4.44,
+      "momentum_5d": 0.22,
+      "annualized_vol": 27.94,
+      "signal": "watch",
       "history": [
         {
           "ds": "2026-10-07",
@@ -4326,7 +4326,7 @@
         },
         {
           "ds": "2026-12-31",
-          "y": 55.845001220703125
+          "y": 55.540000915527344
         }
       ],
       "forecast_dates": [
