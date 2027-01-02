@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T15:38:43.183650+00:00",
+  "generated_at": "2027-01-02T14:16:59.667846+00:00",
   "tickers": [
     "AAPL",
     "MSFT",
@@ -293,20 +293,20 @@
       "ticker": "MSFT",
       "latest_price": 457.31,
       "forecast": [
-        465.52,
-        460.98,
-        458.81,
-        460.36,
-        454.33,
-        447.24,
-        441.05
+        458.29,
+        453.97,
+        446.95,
+        438.38,
+        425.81,
+        411.33,
+        396.91
       ],
-      "next_day_price": 465.52,
-      "next_day_pct": 1.79,
-      "pct_change_7d": -3.56,
+      "next_day_price": 458.29,
+      "next_day_pct": 0.21,
+      "pct_change_7d": -13.21,
       "momentum_5d": -2.0,
       "annualized_vol": 36.19,
-      "signal": "watch",
+      "signal": "bearish",
       "history": [
         {
           "ds": "2026-10-07",
@@ -563,17 +563,17 @@
       "ticker": "GOOGL",
       "latest_price": 281.25,
       "forecast": [
-        284.29,
-        287.69,
+        284.33,
         287.73,
-        289.29,
-        288.5,
-        287.54,
-        284.47
+        287.78,
+        289.34,
+        288.55,
+        287.59,
+        284.52
       ],
-      "next_day_price": 284.29,
-      "next_day_pct": 1.08,
-      "pct_change_7d": 1.15,
+      "next_day_price": 284.33,
+      "next_day_pct": 1.09,
+      "pct_change_7d": 1.16,
       "momentum_5d": -3.98,
       "annualized_vol": 38.08,
       "signal": "watch",
